@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRIME MEDICAL</title>
+   <style>
+         form {
+               background-color: rgb(150, 202, 223);
+               padding: 10px 10px 10px 10px;
+               margin: 200px 200px 200px 200px;
+               background-image: url(images/bgabout.webp);
+               background-repeat: no-repeat;
+               background-size: cover;
+               border-radius: 10px;
+               border: 3px black solid;
+               
+               
+        }
+        label{
+            color: red;
+    
+        
+        }
+        input[type="submit"]
+        {
+            margin-left: 400px;
+            align-items: center
+        
+        }
+        input[type="submit"]{
+            background-color: skyblue;
+        }
+        body{
+            
+            background-image:url(images/appt2.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+    <label for="a"> First Name</label>
+    <input type="text" id="a" name="fname">
+    <label for="z"> Last Name</label>
+    <input type="text" id="z" name="lname">
+    <br><br>
+    <label for="">DATE OF BIRTH</label>
+   <input type="date">
+     <label for="GENDER">GENDER</label>
+    <input type="radio" name="GENDER" checked>
+   <label for="">MALE</label>
+   <input type="radio" name="GENDER">
+   <label for="">FEMALE</label>
+   <br><br>
+    <label for="b">address</label>
+    <textarea name="address" id="b" cols="14" rows="2" placeholder="type address here"></textarea>
+    <label for="phn">PHONE NO</label>
+   <input type="text" name="phone" id="phn" maxlength="\d(10)">
+   <br><br>
+   <label for="">EMAIL</label>
+        <input type="email" >
+    <label for="visit" >Have you ever visited the hospital before?</label>
+    <input type="radio" name="visit" checked>
+   <label for="">YES</label>
+   <input type="radio" name="visit">
+   <label for="">NO</label>
+   <br><br>
+    <label for="d">Which procedure do you want to make an appointment for?</label>
+    <select name="Which procedure do you want to make an appointment for? " id="d">
+        <option value=""selected disabled hidden>select here</option>
+        <option value="Medical Examination">Medical Examination</option>
+        <option value="Regular Checkup">Regular Checkup</option>
+        <option value="Result Analysis">Result Analysis</option>
+        <option value="Consultation">Consultation</option>
+    </select>
+    <br><br>
+    <input type="submit" value="submit" >
+    
+</body>
+</html>
